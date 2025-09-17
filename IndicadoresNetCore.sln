@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndicadoresNetCore", "IndicadoresNetCore\IndicadoresNetCore.csproj", "{CE20695A-1A7E-4FC1-AC11-835F3ED7FCF8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE20695A-1A7E-4FC1-AC11-835F3ED7FCF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE20695A-1A7E-4FC1-AC11-835F3ED7FCF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE20695A-1A7E-4FC1-AC11-835F3ED7FCF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE20695A-1A7E-4FC1-AC11-835F3ED7FCF8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D7AC307-A09F-4F23-933B-4410A6E2077C}
+	EndGlobalSection
+EndGlobal
